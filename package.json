@@ -1,0 +1,24 @@
+{
+  "name": "location-script",
+  "version": "1.0.0",
+  "description": "A Next.js application to display user location data based on IP address.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [
+    "nextjs",
+    "location",
+    "ip",
+    "geolocation"
+  ],
+  "author": "Juan Silva",
+  "license": "MIT",
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
